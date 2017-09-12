@@ -42,7 +42,11 @@ There are many possible extensions to more complicated situations, depending on 
 
 - [Cartopy](http://scitools.org.uk/cartopy/), a library of cartographic tools for Python. (This is replacing the matplotlib library [basemap](https://matplotlib.org/basemap/)).
 
-- [folium](https://github.com/python-visualization/folium) provides tools for plotting data on maps with [leaflet.js](http://leafletjs.com/)
+- [folium](https://github.com/python-visualization/folium) provides tools for plotting data on maps with [leaflet.js](http://leafletjs.com/). Some examples of plotting raster data or images on maps:
+  - http://nbviewer.jupyter.org/github/python-visualization/folium/blob/master/examples/ImageOverlay.ipynb
+  - http://nbviewer.jupyter.org/github/python-visualization/folium/blob/master/examples/GeodedeticImageOverlay.ipynb
+  - http://nbviewer.jupyter.org/github/python-visualization/folium/blob/master/examples/GulfStreamImageOverlay.ipynb
+  - http://nbviewer.jupyter.org/github/python-visualization/folium/blob/master/examples/FloatImage.ipynb
 
 - [ipyleaflet](https://github.com/ellisonbg/ipyleaflet) also provides interactive tools for working with [leaflet.js](http://leafletjs.com/), but it's not clear how to use in combination with rendering other data sets.
 
