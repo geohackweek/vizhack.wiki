@@ -10,7 +10,7 @@ Add more possible tools below, or start a new wiki page with more information ab
 - [Randy LeVeque](http://faculty.washington.edu/rjl/), [@rjleveque](https://github.com/rjleveque)
 - [Tony Cannistra](http://escience.washington.edu/people/tony-cannistra/), [@acannistra](https://github.com/acannistra)
 - [Ray Cakir](http://file.dnr.wa.gov/publications/ger_bio_recep_cakir.pdf)
-- [Jake Steinberg]
+- Jake Steinberg
 - Add yourself!
 
 ## Github repository
