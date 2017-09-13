@@ -12,6 +12,7 @@ Add more possible tools below, or start a new wiki page with more information ab
 - [Ray Cakir](http://file.dnr.wa.gov/publications/ger_bio_recep_cakir.pdf)
 - Jake Steinberg
 - Hillary Scannell
+- [Alicia Hotovec-Ellis](https://www.usgs.gov/staff-profiles/alicia-j-hotovec-ellis), [@ahotovec](https://github.com/ahotovec)
 - Add yourself!
 
 ## Github repository
