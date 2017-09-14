@@ -53,6 +53,8 @@ There are many possible extensions to more complicated situations, depending on 
 
 - [ipyleaflet](https://github.com/ellisonbg/ipyleaflet) also provides interactive tools for working with [leaflet.js](http://leafletjs.com/), but it's not clear how to use in combination with rendering other data sets.
 
+- [mplleaflet](https://github.com/jwass/mplleaflet) converts a matplotlib plot into a webpage containing a pannable, zoomable Leaflet map. It can also embed the Leaflet map in an IPython notebook. 
+
 - [Cesium](https://cesiumjs.org/) is a JavaScript library for interacting with 3D globes and maps, and can be used from Jupyter notebooks using the Python interface [cesiumpy](https://pypi.python.org/pypi/cesiumpy). This can be used to render kml files to display data, but not clear how to interact easily with the data.
 
 - [bokeh](http://bokehplots.com/pages/about-bokeh.html) is a Python interactive visualization library that targets modern web browsers for presentation. It can be used to interact with certain kinds of large data sets such as scatter plots and time series, but not clear if it can easily work with the sort of data we have in mind.
